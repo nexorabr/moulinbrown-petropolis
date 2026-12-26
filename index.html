@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Moulin Brown | Doceria em Petrópolis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2a150c;--cacau2:#3d2216;--selo:#ee9a2b;--selo-e:#a85a0a;--creme:#f6ead6;--kraft:#d9b98a;--tpm:#e4502f;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.55 'Hanken Grotesk',sans-serif;background:var(--creme);color:var(--cacau)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Bitter,serif;font-weight:800;line-height:1.02;letter-spacing:-.01em}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--m)}
+section{padding:72px 0}
+.rot{font:700 13px/1 'Hanken Grotesk';letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;color:var(--selo-e)}
+.ped .rot{color:var(--cacau)}
+.dk .rot{color:var(--selo)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--selo);color:var(--cacau);font:800 16px Bitter;text-decoration:none;border:2px solid var(--cacau);box-shadow:4px 4px 0 var(--cacau);border-radius:6px}
+.dk .btn{border-color:var(--creme);box-shadow:4px 4px 0 var(--creme)}
+.btn.o{background:transparent;color:var(--creme);box-shadow:none;border-color:var(--creme)}
+/* topo */
+.top{background:var(--cacau);color:var(--creme);padding:0}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:14px var(--m);max-width:1160px;margin:0 auto}
+.bar b{font:800 20px Bitter}.bar .btn{min-height:40px;padding:0 16px;font-size:14px;box-shadow:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);}
+.hero .pic{aspect-ratio:4/3.4;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--m) 56px;position:relative}
+.hero h1{font-size:clamp(46px,13vw,92px);color:var(--creme)}
+.hero h1 em{font-style:normal;color:var(--selo)}
+.hero p{margin:20px 0 28px;max-width:34ch;color:#e9d9bd}
+.hero .bt{display:flex;gap:14px;flex-wrap:wrap}
+.selo{position:absolute;right:var(--m);top:-58px;width:116px;height:116px;border-radius:50%;background:var(--selo);color:var(--cacau);display:grid;place-items:center;text-align:center;font:800 14px/1.1 Bitter;border:3px dashed var(--cacau);outline:5px solid var(--selo)}
+.selo strong{display:block;font-size:34px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:640px}.hero .tx{align-self:center;padding:40px 40px 40px max(var(--m),calc((100vw - 1160px)/2 + 20px))}.hero .pic{order:2;aspect-ratio:auto;height:100%}.selo{top:auto;bottom:24px;right:-58px;z-index:2}}
+/* faixa */
+.faixa{background:var(--selo);color:var(--cacau);padding:22px 0;overflow:hidden}
+.faixa .w{display:flex;flex-wrap:wrap;gap:10px 36px;align-items:baseline;justify-content:center;font:700 17px Bitter}
+.faixa b{font-size:34px;font-weight:800}
+/* vitrine */
+.vit{background:var(--creme)}
+.vit h2{font-size:clamp(34px,8vw,56px);margin-bottom:12px}
+.vit .sub{max-width:46ch;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#fff8ea;border:2px solid var(--cacau);box-shadow:5px 5px 0 var(--selo);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5}
+.card img{width:100%;height:100%;object-fit:cover}
+.card div.b{padding:14px 14px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:21px}.card p{font-size:15px;line-height:1.4;flex:1}
+.card .btn{min-height:44px;font-size:14px;padding:0 12px;box-shadow:none}
+.card:last-child:nth-child(odd){grid-column:1/-1}
+.card:last-child:nth-child(odd) .pic{aspect-ratio:16/10}
+@media(min-width:900px){.cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}.card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3}.card:nth-child(4) .pic,.card:nth-child(5) .pic{aspect-ratio:16/10}.card:last-child:nth-child(odd){grid-column:span 3}}
+/* loja */
+.dk{background:var(--cacau);color:var(--creme)}
+.loja .g{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.loja h2{font-size:clamp(34px,8vw,58px);margin-bottom:16px}
+.loja .pic{border:3px solid var(--selo);aspect-ratio:1/1.02}
+.loja .pic img{width:100%;height:100%;object-fit:cover}
+.loja address{font-style:normal;margin-top:20px;padding:18px;border:2px dashed var(--selo)}
+@media(min-width:900px){.loja .g{grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:center;gap:64px}}
+/* galeria */
+.gal h2{font-size:clamp(32px,7vw,50px);margin-bottom:28px}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gg img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;border:2px solid var(--cacau)}
+.gg .l{grid-column:1/-1}.gg .l img{aspect-ratio:16/10}
+@media(min-width:900px){.gg{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.gg .l{grid-column:span 2}}
+/* depoimentos */
+.dep h2{font-size:clamp(32px,7vw,50px);margin-bottom:28px}
+.dd{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dd blockquote{background:var(--creme);color:var(--cacau);padding:26px;border-radius:6px;font:700 21px/1.35 Bitter;position:relative}
+.dd blockquote footer{font:500 14px 'Hanken Grotesk';margin-top:16px;color:var(--selo-e)}
+@media(min-width:900px){.dd{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--kraft)}
+.ped h2{font-size:clamp(34px,8vw,56px);margin-bottom:10px}
+[data-pedido]{margin-top:26px;background:var(--creme);border:2px solid var(--cacau);box-shadow:6px 6px 0 var(--cacau);padding:24px;max-width:720px}
+[data-pedido] fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+[data-pedido] legend{font:800 20px Bitter;margin-bottom:12px}
+[data-pedido] fieldset label{padding:10px 16px;border:2px solid var(--cacau);border-radius:6px;font-weight:700}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--cacau);color:var(--selo)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--tpm);outline-offset:2px}
+[data-pedido] input[type=text]{margin:8px 0 18px;border:2px solid var(--cacau);padding:0 12px;background:#fff;font-family:inherit}
+[data-pedido] [data-msg]{background:#fff8ea;padding:14px;border-left:5px solid var(--selo);margin-bottom:18px;font-size:15px}
+/* duvidas */
+.duv h2{font-size:clamp(32px,7vw,50px);margin-bottom:24px}
+details{border-top:2px solid var(--cacau)}details:last-of-type{border-bottom:2px solid var(--cacau)}
+summary{font:800 19px Bitter;padding:8px 0}
+details p{padding:0 0 18px;max-width:60ch}
+/* horario */
+.hor .g{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.hor h2{font-size:clamp(32px,7vw,50px);margin-bottom:18px}
+.hor table{border-collapse:collapse;width:100%;max-width:460px}
+.hor td{padding:10px 0;border-bottom:1px solid #6b4a36}.hor td:last-child{text-align:right;font-weight:700}
+@media(min-width:900px){.hor .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer.f{background:var(--cacau);color:#bba58a;padding:0 0 110px;font-size:14px}
+footer.f .w{border-top:1px solid #5a3a28;padding-top:22px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .btn{width:100%}
+@media(min-width:900px){.fixo{left:auto;right:24px;width:260px}}
+</style></head><body>
+<header class="top dk">
+ <div class="bar"><b>Moulin Brown</b><a class="btn" data-btn data-botao-topo href="#pedido">Fazer pedido</a></div>
+ <div class="hero">
+  <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/bolo.jpg" width="1200" height="1395" alt="Bolo alto de brownie com creme e barras de chocolate por cima"></div></div>
+  <div class="tx"><div class="selo" aria-hidden="true"><span>nota no<br>Google<strong>4,2</strong></span></div>
+   <p class="rot" data-abre="0">Doceria em Petrópolis</p>
+   <h1 data-abre="1">Brownie, cookie e <em>bolo de camadas.</em></h1>
+   <p data-abre="2">Doces da Moulin Brown no Quiosque Central, na Galeria Gelli. Escolha o que quer e peça pelo WhatsApp.</p>
+   <div class="bt" data-abre="3" data-cta-topo><a class="btn" data-btn href="#pedido">Monte seu pedido</a><a class="btn o" data-btn href="#vitrine">Ver a vitrine</a></div>
+  </div>
+ </div>
+</header>
+<div class="faixa"><div class="w"><span><b>4,2</b> de nota</span><span><b>547</b> avaliações no Google</span><span>Seg a sex 11h às 19h</span></div></div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <p class="rot">Vitrine</p><h2>O que tem na casa</h2><p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+ <div class="cards">
+  <article class="card"><div class="pic"><img src="img/bolo.jpg" width="1200" height="1395" alt="Bolo alto de brownie" loading="lazy"></div><div class="b"><h3>Bolo alto de brownie</h3><p>Camadas de brownie e creme, com barras de chocolate por cima.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5524981220634?text=Oi%2C%20Moulin%20Brown%21%20Vim%20pelo%20site%20e%20quero%20pedir%20bolo%20alto%20de%20brownie.%20Qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/bolo-amarelo.jpg" width="1200" height="1195" alt="Bolo de camadas com creme amarelo" loading="lazy"></div><div class="b"><h3>Bolo de creme amarelo</h3><p>Camadas de chocolate e creme, coberto de bicos de creme amarelo.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5524981220634?text=Oi%2C%20Moulin%20Brown%21%20Vim%20pelo%20site%20e%20quero%20pedir%20bolo%20de%20creme%20amarelo.%20Qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/brownie.jpg" width="1200" height="1200" alt="Brownie Red Velvet TPM" loading="lazy"></div><div class="b"><h3>Brownie TPM</h3><p>Brownie Red Velvet com cream cheese, 75 g, na embalagem TPM.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5524981220634?text=Oi%2C%20Moulin%20Brown%21%20Vim%20pelo%20site%20e%20quero%20pedir%20brownie%20TPM.%20Qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/cookie.jpg" width="1200" height="1600" alt="Cookie com o papel da Moulin Brown" loading="lazy"></div><div class="b"><h3>Cookies</h3><p>Cookies embalados no papel da Moulin Brown.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5524981220634?text=Oi%2C%20Moulin%20Brown%21%20Vim%20pelo%20site%20e%20quero%20pedir%20cookies.%20Qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card"><div class="pic"><img src="img/doces.jpg" width="1200" height="1204" alt="Bandeja de doces com creme" loading="lazy"></div><div class="b"><h3>Doces de brownie com creme</h3><p>Bicos de creme e cobertura de chocolate sobre a massa de brownie.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5524981220634?text=Oi%2C%20Moulin%20Brown%21%20Vim%20pelo%20site%20e%20quero%20pedir%20doces%20de%20brownie%20com%20creme.%20Qual%20o%20valor%3F">Pedir</a></div></article>
+ </div>
+</div></section>
+
+<section class="dk loja"><div class="w g">
+ <div data-entra="sobe"><p class="rot">A casa</p><h2>Um quiosque no Centro de Petrópolis</h2>
+  <p>O balcão de madeira fica na Galeria Gelli: potes na estante, caixas na mesa e o selo do moinho na placa.</p>
+  <address><b>Quiosque Central</b><br>Rua 16 de Março, 155, Galeria Gelli<br>Centro, Petrópolis RJ, 25620-040</address></div>
+ <div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/loja.jpg" width="828" height="848" alt="Balcão e estante de madeira da Moulin Brown" loading="lazy"></div></div>
+</div></section>
+
+<section class="gal"><div class="w"><h2>De pertinho</h2>
+ <div class="gg">
+  <div class="l"><img src="img/g-doces-baixo.jpg" width="1200" height="520" alt="Doces com creme em copinhos pretos" loading="lazy"></div>
+  <img src="img/g-tpm.jpg" width="840" height="840" alt="Rótulo do brownie TPM" loading="lazy">
+  <img src="img/g-cookie.jpg" width="960" height="880" alt="Cookie partido" loading="lazy">
+  <img src="img/g-amarelo-topo.jpg" width="1000" height="560" alt="Topo de creme amarelo" loading="lazy">
+  <img src="img/g-bolo-topo.jpg" width="900" height="800" alt="Topo do bolo com barras de chocolate" loading="lazy">
+  <div class="l"><img src="img/g-doces-cima.jpg" width="1200" height="520" alt="Bandeja de doces" loading="lazy"></div>
+ </div></div></section>
+
+<section class="dk dep"><div class="w"><p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2>
+ <div class="dd">
+  <blockquote data-entra="sobe">“Pra mim que não sou chegada a doce achei perfeito, minha escolha foi o cookie de Nutella estava crocante por fora, cremoso por dentro, a explosão de sabor é surreal!”<footer>Criscia V. no Google</footer></blockquote>
+  <blockquote data-entra="sobe">“Excelente! Brownies muito gostosos e excelente atendimento também. Super recomendo”<footer>Fabiano M. no Google</footer></blockquote>
+ </div></div></section>
+
+<section class="ped" id="pedido"><div class="w"><p class="rot">Pedido</p><h2>Monte o seu pedido</h2><p>Marque o que quer e envie. Os valores a gente passa na conversa.</p>
+ <form data-pedido="5524981220634" data-oi="Oi, Moulin Brown! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="bolo alto de brownie">Bolo alto de brownie</label>
+   <label><input type="checkbox" value="bolo de creme amarelo">Bolo de creme amarelo</label>
+   <label><input type="checkbox" value="brownie TPM">Brownie TPM</label>
+   <label><input type="checkbox" value="cookies">Cookies</label>
+   <label><input type="checkbox" value="doces de brownie com creme">Doces com creme</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Moulin Brown! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5524981220634" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section class="duv"><div class="w"><h2>Dúvidas</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em enviar: a mensagem abre pronta no WhatsApp da Moulin Brown.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+ <details><summary>Onde fica?</summary><p>Quiosque Central, Rua 16 de Março, 155, Galeria Gelli, Centro de Petrópolis.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 11h às 19h. Sábado e domingo, das 11h às 16h.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="dk hor"><div class="w g"><div><p class="rot">Horário</p><h2>Quando passar por lá</h2>
+ <table><tr><td>Segunda a sexta</td><td>11h às 19h</td></tr><tr><td>Sábado</td><td>11h às 16h</td></tr><tr><td>Domingo</td><td>11h às 16h</td></tr></table></div>
+ <div><p class="rot">Endereço</p><h2>Galeria Gelli</h2><p style="margin-bottom:22px">Quiosque Central, Rua 16 de Março, 155, Centro, Petrópolis RJ.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5524981220634">Chamar no WhatsApp</a></div></div></section>
+<footer class="f"><div class="w">Moulin Brown · Petrópolis RJ</div></footer>
+<div class="fixo" id="fx"><a class="btn" data-btn href="#pedido">Fazer pedido</a></div>
+<script>
+(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
